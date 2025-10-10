@@ -166,8 +166,8 @@ export const isValidEmail = (email: string): boolean => {
 };
 
 export const isValidPhone = (phone: string): boolean => {
-  const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
-  return phoneRegex.test(phone.replace(/[\s\-\(\)]/g, ""));
+  const phoneRegex = /^[1-9][\d]{0,15}$/;
+  return phoneRegex.test(phone.replace(/[\s\-(\)]/g, ""));
 };
 
 export const isValidUrl = (url: string): boolean => {
@@ -252,7 +252,7 @@ export const debounce = <T extends (...args: any[]) => any>(
   func: T,
   wait: number,
 ): ((...args: Parameters<T>) => void) => {
-  let timeout: NodeJS.Timeout;
+  let timeout: NodeJS.Timeout; //just a TypeScript type
 
   return (...args: Parameters<T>) => {
     clearTimeout(timeout);
