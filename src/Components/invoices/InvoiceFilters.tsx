@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Search, Filter, Calendar, X } from 'lucide-react';
 import { Invoice } from '../../data/invoices';
 

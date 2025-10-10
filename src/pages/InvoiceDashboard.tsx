@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import { useState, useMemo } from 'react';
 import { sampleInvoices, Invoice } from '../data/invoices';
 import InvoiceStatsCard from '../Components/invoices/InvoiceStatsCard';
 import InvoiceCard from '../Components/invoices/InvoiceCard';

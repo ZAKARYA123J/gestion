@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { sampleOrders } from '../data/orders';
 import { sampleInvoices } from '../data/invoices';

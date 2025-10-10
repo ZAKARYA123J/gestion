@@ -1,4 +1,3 @@
-import React from 'react';
 import { Invoice, getInvoiceStatusColor, getInvoiceStatusLabel } from '../../data/invoices';
 import { X, Calendar, User, Mail, MapPin, Download, Send, Edit, Trash2 } from 'lucide-react';
 

@@ -1,11 +1,9 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import {
-  Settings,
   User,
   Bell,
   Shield,
   Palette,
-  Globe,
   Download,
   Upload,
   Trash2,
@@ -14,7 +12,6 @@ import {
   EyeOff,
   Mail,
   Phone,
-  MapPin,
   Building,
   CreditCard,
   Truck,

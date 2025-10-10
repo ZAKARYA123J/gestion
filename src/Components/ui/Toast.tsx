@@ -44,11 +44,16 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     setToasts((prev) => [...prev, newToast]);
 
     // Auto remove toast after duration
+    if(newToast.duration){
     if (newToast.duration > 0) {
       setTimeout(() => {
         removeToast(id);
       }, newToast.duration);
     }
+    else {
+      throw new Error("error")
+    }
+  }
   };
 
   const removeToast = (id: string) => {
